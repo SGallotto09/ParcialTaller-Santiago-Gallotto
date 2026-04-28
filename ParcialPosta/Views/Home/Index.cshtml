@@ -1,0 +1,28 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+<div class="contenedor-general">
+    <div class="text-center">
+        <h1 class="display-4">Bienvenido</h1>
+    </div>
+
+    <div class="div-taller">
+        <h1>Gestión de vehículos</h1>
+        <p>Administra, visualiza y organiza tus vehículos de forma eficiente</p>
+
+        <a asp-controller="vehiculoes" asp-action="Index" class="btn btn-primary btnVer">
+            Ver Vehículos
+        </a>
+
+        <a asp-controller="vehiculoes" asp-action="PorTipo" class="btn btn-primary">
+            Ver cantidad de Vehículos
+        </a>
+
+        <a asp-controller="vehiculoes" asp-action="Create" class="btn btn-primary">
+            Agregar Vehículo
+        </a>
+
+        
+    </div>
+</div>
+

@@ -1,0 +1,96 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+  background-color: ghostwhite;
+  font-family: sans-serif;
+}
+
+:root {
+    --sombra-botones: 0px 3px 8px rgba(0, 0, 0, 0.413);
+}
+
+.div-taller {
+    background-color: wheat;
+    color: black;
+    padding: 80px 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.div-taller h1 {
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.div-taller p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.contenedor-general{
+    align-content: center;
+    margin: 40px;
+}
+
+.linkVehiculo {
+    background-color: wheat;
+    color: black;
+    text-decoration: none;
+}
+
+.btn-primary {
+    background-color: grey;
+    border: none;
+    box-shadow: var(--sombra-botones);
+}
+
+.btn-primary:hover {
+    transition: 0.3s;
+}
+
+.containerFooter {
+    background-color: white;
+}
+
+.text-muted p {
+    text-align: center;
+    color: black; 
+    margin: 0 auto; 
+}
+
+.flex-grow-1 {
+    display: flex;
+    justify-content: space-around;
+}
+
+.nav-item a {
+    background-color: wheat;
+    border-radius: 10px;
+    box-shadow: var(--sombra-botones);
+}
+
+.nav-item a:hover {
+    color: white;
+    background-color: grey;
+    border-radius: 10px;
+    box-shadow: var(--sombra-botones);
+    transition: 0.3s;
+}

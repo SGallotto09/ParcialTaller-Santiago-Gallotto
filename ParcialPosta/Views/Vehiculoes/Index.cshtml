@@ -1,0 +1,65 @@
+﻿@model IEnumerable<ParcialPosta.Models.Vehiculo>
+
+@{
+    ViewData["Title"] = "Pagina principal";
+}
+
+@if (!Model.Any())
+{
+    <h2>No existe ningun vehículo registrado</h2>
+    <p>
+        <a asp-action="Create">Cargar Vehículo</a>
+    </p>
+}
+else
+{
+    <h1>Vehículos</h1>
+    <p>
+        <a asp-action="Create" class="btn btn-primary">Cargar Vehículo</a>
+    </p>
+    <table class="table">
+        <thead>
+            <tr>
+                <th>
+                    @Html.DisplayNameFor(model => model.Patente)
+                </th>
+                <th>
+                    @Html.DisplayNameFor(model => model.Anio)
+                </th>
+                <th>
+                    @Html.DisplayNameFor(model => model.NombreDuenio)
+                </th>
+                <th>
+                    @Html.DisplayNameFor(model => model.TipoVehiculo)
+                </th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.Patente)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.Anio)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.NombreDuenio)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.TipoVehiculo.Descripcion)
+                    </td>
+                    <td>
+                        <a asp-action="Edit" asp-route-id="@item.ID" class="btn btn-primary">Editar</a> |
+                        <a asp-action="Details" asp-route-id="@item.ID" class="btn btn-primary">Detalles</a> |
+                        <a asp-action="Delete" asp-route-id="@item.ID" class="btn btn-primary">Eliminar</a>
+                    </td>
+                </tr>
+                
+            }
+        </tbody>
+    </table>
+}
+

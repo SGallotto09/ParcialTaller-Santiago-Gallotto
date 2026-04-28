@@ -1,0 +1,153 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Hernan\\source\\repos\\ParcialPosta\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3D34AFE8-6952-4AE6-8CF4-353F4CA3CBB0}|ParcialPosta\\ParcialPosta.csproj|c:\\users\\hernan\\source\\repos\\parcialposta\\parcialposta\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{3D34AFE8-6952-4AE6-8CF4-353F4CA3CBB0}|ParcialPosta\\ParcialPosta.csproj|solutionrelative:parcialposta\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D34AFE8-6952-4AE6-8CF4-353F4CA3CBB0}|ParcialPosta\\ParcialPosta.csproj|c:\\users\\hernan\\source\\repos\\parcialposta\\parcialposta\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D34AFE8-6952-4AE6-8CF4-353F4CA3CBB0}|ParcialPosta\\ParcialPosta.csproj|solutionrelative:parcialposta\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D34AFE8-6952-4AE6-8CF4-353F4CA3CBB0}|ParcialPosta\\ParcialPosta.csproj|c:\\users\\hernan\\source\\repos\\parcialposta\\parcialposta\\views\\vehiculoes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D34AFE8-6952-4AE6-8CF4-353F4CA3CBB0}|ParcialPosta\\ParcialPosta.csproj|solutionrelative:parcialposta\\views\\vehiculoes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D34AFE8-6952-4AE6-8CF4-353F4CA3CBB0}|ParcialPosta\\ParcialPosta.csproj|c:\\users\\hernan\\source\\repos\\parcialposta\\parcialposta\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D34AFE8-6952-4AE6-8CF4-353F4CA3CBB0}|ParcialPosta\\ParcialPosta.csproj|solutionrelative:parcialposta\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D34AFE8-6952-4AE6-8CF4-353F4CA3CBB0}|ParcialPosta\\ParcialPosta.csproj|c:\\users\\hernan\\source\\repos\\parcialposta\\parcialposta\\views\\vehiculoes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D34AFE8-6952-4AE6-8CF4-353F4CA3CBB0}|ParcialPosta\\ParcialPosta.csproj|solutionrelative:parcialposta\\views\\vehiculoes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D34AFE8-6952-4AE6-8CF4-353F4CA3CBB0}|ParcialPosta\\ParcialPosta.csproj|c:\\users\\hernan\\source\\repos\\parcialposta\\parcialposta\\views\\vehiculoes\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D34AFE8-6952-4AE6-8CF4-353F4CA3CBB0}|ParcialPosta\\ParcialPosta.csproj|solutionrelative:parcialposta\\views\\vehiculoes\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D34AFE8-6952-4AE6-8CF4-353F4CA3CBB0}|ParcialPosta\\ParcialPosta.csproj|c:\\users\\hernan\\source\\repos\\parcialposta\\parcialposta\\views\\vehiculoes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D34AFE8-6952-4AE6-8CF4-353F4CA3CBB0}|ParcialPosta\\ParcialPosta.csproj|solutionrelative:parcialposta\\views\\vehiculoes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D34AFE8-6952-4AE6-8CF4-353F4CA3CBB0}|ParcialPosta\\ParcialPosta.csproj|c:\\users\\hernan\\source\\repos\\parcialposta\\parcialposta\\views\\vehiculoes\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D34AFE8-6952-4AE6-8CF4-353F4CA3CBB0}|ParcialPosta\\ParcialPosta.csproj|solutionrelative:parcialposta\\views\\vehiculoes\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Hernan\\source\\repos\\ParcialPosta\\ParcialPosta\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ParcialPosta\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Hernan\\source\\repos\\ParcialPosta\\ParcialPosta\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ParcialPosta\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T23:58:03.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Hernan\\source\\repos\\ParcialPosta\\ParcialPosta\\Views\\Vehiculoes\\Create.cshtml",
+              "RelativeDocumentMoniker": "ParcialPosta\\Views\\Vehiculoes\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Hernan\\source\\repos\\ParcialPosta\\ParcialPosta\\Views\\Vehiculoes\\Create.cshtml",
+              "RelativeToolTip": "ParcialPosta\\Views\\Vehiculoes\\Create.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T23:46:41.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Hernan\\source\\repos\\ParcialPosta\\ParcialPosta\\Views\\Vehiculoes\\Delete.cshtml",
+              "RelativeDocumentMoniker": "ParcialPosta\\Views\\Vehiculoes\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Hernan\\source\\repos\\ParcialPosta\\ParcialPosta\\Views\\Vehiculoes\\Delete.cshtml",
+              "RelativeToolTip": "ParcialPosta\\Views\\Vehiculoes\\Delete.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACgAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T23:46:40.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Hernan\\source\\repos\\ParcialPosta\\ParcialPosta\\Views\\Vehiculoes\\Details.cshtml",
+              "RelativeDocumentMoniker": "ParcialPosta\\Views\\Vehiculoes\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Hernan\\source\\repos\\ParcialPosta\\ParcialPosta\\Views\\Vehiculoes\\Details.cshtml",
+              "RelativeToolTip": "ParcialPosta\\Views\\Vehiculoes\\Details.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T23:46:40.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Hernan\\source\\repos\\ParcialPosta\\ParcialPosta\\Views\\Vehiculoes\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ParcialPosta\\Views\\Vehiculoes\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Hernan\\source\\repos\\ParcialPosta\\ParcialPosta\\Views\\Vehiculoes\\Edit.cshtml",
+              "RelativeToolTip": "ParcialPosta\\Views\\Vehiculoes\\Edit.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T23:46:39.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Hernan\\source\\repos\\ParcialPosta\\ParcialPosta\\Views\\Vehiculoes\\Index.cshtml",
+              "RelativeDocumentMoniker": "ParcialPosta\\Views\\Vehiculoes\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Hernan\\source\\repos\\ParcialPosta\\ParcialPosta\\Views\\Vehiculoes\\Index.cshtml",
+              "RelativeToolTip": "ParcialPosta\\Views\\Vehiculoes\\Index.cshtml",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAAD8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T23:40:11.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Hernan\\source\\repos\\ParcialPosta\\ParcialPosta\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ParcialPosta\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Hernan\\source\\repos\\ParcialPosta\\ParcialPosta\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ParcialPosta\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T23:27:22.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\Hernan\\source\\repos\\ParcialPosta\\ParcialPosta\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "ParcialPosta\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\Hernan\\source\\repos\\ParcialPosta\\ParcialPosta\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "ParcialPosta\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAIwFkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-27T23:26:39.546Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

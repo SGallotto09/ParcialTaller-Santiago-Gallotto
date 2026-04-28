@@ -1,0 +1,45 @@
+﻿@model IEnumerable<ParcialPosta.Models.RegistradosPorTipo>
+
+@{
+    ViewData["Title"] = "Pagina principal";
+}
+
+@if (!Model.Any())
+{
+    <h2>No existe ningun vehículo registrado</h2>
+    <p>
+        <a asp-action="Create">Cargar Vehículo</a>
+    </p>
+}
+else
+{
+    <h1>Vehículos</h1>
+
+    <table class="table">
+        <thead>
+            <tr>
+                <th>
+                    @Html.DisplayNameFor(model => model.Tipo)
+                </th>
+                <th>
+                    @Html.DisplayNameFor(model => model.Cantidad)
+                </th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.Tipo)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.Cantidad)
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    
+}
